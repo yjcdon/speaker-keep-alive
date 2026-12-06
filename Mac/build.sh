@@ -9,12 +9,8 @@ resources="$app/Contents/Resources"
 iconset="$build_dir/SpeakerKeepAlive.iconset"
 mkdir -p "$app/Contents/MacOS" "$resources" "$iconset"
 
-for arch in arm64 x86_64; do
-    xcrun swiftc -swift-version 6 -target "$arch-apple-macos14.0" -O -warnings-as-errors \
-        -o "$build_dir/SpeakerKeepAlive-$arch" "$source_dir"/*.swift
-done
-xcrun lipo -create "$build_dir/SpeakerKeepAlive-arm64" "$build_dir/SpeakerKeepAlive-x86_64" \
-    -output "$app/Contents/MacOS/SpeakerKeepAlive"
+xcrun swiftc -swift-version 6 -target arm64-apple-macos14.0 -O -warnings-as-errors \
+    -o "$app/Contents/MacOS/SpeakerKeepAlive" "$source_dir"/*.swift
 
 app_icon="$build_dir/speaker.png"
 sips -s format png "$assets/speaker.ico" --out "$app_icon" >/dev/null

@@ -1,17 +1,17 @@
 # 音箱静音保活 · Speaker Keep Alive
 
-**音箱静音保活（Speaker Keep Alive）支持 Windows 10 和 macOS 14 及以上版本。它向指定音箱持续发送静音音频，尝试避免蓝牙音箱闲置后自动关机。**
+**音箱静音保活（Speaker Keep Alive）适用于 Windows 10 电脑，以及运行 macOS 14 或更新版本的 Apple 芯片 Mac。它向指定音箱持续发送静音音频，尝试避免蓝牙音箱闲置后自动关机。**
 
 | 版本 | 源码目录 | 获取方式 |
 | --- | --- | --- |
 | macOS | [Mac/](Mac/) | [下载 macOS ZIP](https://github.com/yjcdon/speaker-keep-alive/releases/latest/download/SpeakerKeepAlive-macOS.zip) |
-| Windows | [Windows/](Windows/) | [下载 Windows EXE](https://github.com/yjcdon/speaker-keep-alive/releases/latest/download/SpeakerKeepAlive.exe) |
+| Windows | [Windows/](Windows/) | [下载 Windows EXE](https://github.com/yjcdon/speaker-keep-alive/releases/download/v1.2.3/SpeakerKeepAlive.exe) |
 
 [发行记录](https://github.com/yjcdon/speaker-keep-alive/releases) · [版本复盘](docs/versions/) · [反馈问题](https://github.com/yjcdon/speaker-keep-alive/issues)
 
 ## macOS
 
-Mac 版使用 Swift、AppKit 和 Core Audio，同时支持 Apple 芯片和 Intel Mac。
+Mac 版使用 Swift、AppKit 和 Core Audio，安装包面向 Apple 芯片 Mac。
 
 1. 下载并解压 macOS ZIP，将 `SpeakerKeepAlive.app` 拖入「应用程序」并打开。
 2. 连上蓝牙音箱，点击菜单栏的音箱图标，勾选要保活的设备。设备默认均未勾选，应用可以同时向多个勾选的设备发送全零静音。
@@ -40,7 +40,7 @@ open Mac/.build/SpeakerKeepAlive.app
 
 运行环境：**Windows 10、.NET Framework 4.8**。下载的 EXE 可直接运行，无需安装程序。
 
-1. 在 [Releases](https://github.com/yjcdon/speaker-keep-alive/releases/latest) 下载 `SpeakerKeepAlive.exe`，放到准备长期保留的文件夹并双击运行。
+1. 下载 [Windows 发行包](https://github.com/yjcdon/speaker-keep-alive/releases/download/v1.2.3/SpeakerKeepAlive.exe)，放到准备长期保留的文件夹并双击运行。
 2. 连接音箱，右键任务栏通知区域中的程序图标，点击“选择保活音箱”，选定目标设备。
 3. 关闭状态窗口后，程序继续在托盘运行。通过托盘菜单可查看“运行状态”、暂停或继续保活、设置“开机自启”以及退出。
 
