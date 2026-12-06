@@ -48,7 +48,7 @@
 ```powershell
 git clone https://github.com/yjcdon/speaker-keep-alive.git
 cd speaker-keep-alive
-& '.\build.ps1'
+& '.\Windows\build.ps1'
 ```
 
-生成的 `SpeakerKeepAlive.exe` 位于仓库根目录。版本变化见 [Releases](https://github.com/yjcdon/speaker-keep-alive/releases)。
+生成的 `SpeakerKeepAlive.exe` 位于 `Windows/`。版本变化见 [Releases](https://github.com/yjcdon/speaker-keep-alive/releases)。
